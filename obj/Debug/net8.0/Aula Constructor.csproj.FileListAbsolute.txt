@@ -1,0 +1,14 @@
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\bin\Debug\net8.0\Aula Constructor.exe
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\bin\Debug\net8.0\Aula Constructor.deps.json
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\bin\Debug\net8.0\Aula Constructor.runtimeconfig.json
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\bin\Debug\net8.0\Aula Constructor.dll
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\bin\Debug\net8.0\Aula Constructor.pdb
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.AssemblyInfoInputs.cache
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.AssemblyInfo.cs
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.csproj.CoreCompileInputs.cache
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.dll
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\refint\Aula Constructor.dll
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.pdb
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\Aula Constructor.genruntimeconfig.cache
+C:\Users\thiag\OneDrive\Documents\Aula Constructor\obj\Debug\net8.0\ref\Aula Constructor.dll
